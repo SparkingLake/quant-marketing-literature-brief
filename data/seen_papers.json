@@ -1692,6 +1692,12 @@
       "source": "SSRN",
       "title": "The AI Singularity and Antitrust"
     },
+    "doi:10.2139/ssrn.7815558": {
+      "brief_date": "2026-12-24",
+      "first_seen_at": "2026-12-24T06:42:09Z",
+      "source": "SSRN",
+      "title": "ScrolloScore: A Framework for Inferring Scroll Behavior as a Predictor of E-Commerce Conversion"
+    },
     "doi:10.2139/ssrn.7827358": {
       "brief_date": "2026-12-15",
       "first_seen_at": "2026-12-15T19:49:15Z",
@@ -1877,6 +1883,24 @@
       "first_seen_at": "2026-09-29T06:09:09Z",
       "source": "NBER Working Paper",
       "title": "Importers, Market Power and Optimal Tariffs"
+    },
+    "doi:10.3386/w36108": {
+      "brief_date": "2026-12-24",
+      "first_seen_at": "2026-12-24T06:42:09Z",
+      "source": "NBER Working Paper",
+      "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh"
+    },
+    "doi:10.3386/w36120": {
+      "brief_date": "2026-12-24",
+      "first_seen_at": "2026-12-24T06:42:09Z",
+      "source": "NBER Working Paper",
+      "title": "The What and How of Measuring Digital Platform Work"
+    },
+    "doi:10.3386/w36126": {
+      "brief_date": "2026-12-24",
+      "first_seen_at": "2026-12-24T06:42:09Z",
+      "source": "NBER Working Paper",
+      "title": "Geographic Funding Risk and Market Power in Deposit Markets"
     }
   }
 }
